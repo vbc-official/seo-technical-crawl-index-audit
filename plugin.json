@@ -1,0 +1,17 @@
+{
+  "name": "seo-technical-crawl-index-audit",
+  "displayName": "Technical SEO Crawlability, Canonical, Sitemap, and Indexation Audit (Kiểm tra Technical SEO: Thu thập dữ liệu, Canonical, Sitemap và lập chỉ mục)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/seo-technical-crawl-index-audit",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Technical SEO Crawlability, Canonical, Sitemap, and Indexation Audit | Kiểm tra Technical SEO: Thu thập dữ liệu, Canonical, Sitemap và lập chỉ mục - Kiểm toán khả năng thu thập dữ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply seo-technical-crawl-index-audit (Kiểm tra Technical SEO: Thu thập dữ liệu, Canonical, Sitemap và lập chỉ mục) to my current task",
+    "Validate inputs and checklist for seo-technical-crawl-index-audit"
+  ]
+}
